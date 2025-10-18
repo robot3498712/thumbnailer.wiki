@@ -1,1 +1,1 @@
-Welcome to the thumbnailer wiki!
+[Sample images](https://github.com/robot3498712/thumbnailer/wiki/Example-images)
